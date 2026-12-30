@@ -1,0 +1,5 @@
+name: "reddit_prospect_mining"
+title: "Reddit Prospect Mining"
+description: "Turn complaint and ask threads into a ranked list of candidate testers or leads for a named product, based only on what each person publicly stated they need; use after pain mining, as the feeder for public in-thread outreach, never for direct messages."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,5 @@
+name: "reddit_pain_mining"
+title: "Reddit Pain Mining"
+description: "Research what Reddit users criticise about a product or topic, grouped into themes with rough frequencies, severity grades and short verbatim quotes, plus what users switched to; use for complaint and churn research that feeds positioning."
+category: "Work and knowledge"
+include_in_prompt: true

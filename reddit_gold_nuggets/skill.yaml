@@ -1,0 +1,5 @@
+name: "reddit_gold_nuggets"
+title: "Reddit Gold Nuggets"
+description: "Deep-read full Reddit threads including comment trees to extract the few high-value nuggets (concrete tricks, insider knowledge, unmet needs, exact user phrasing), each ranked with a verbatim quote and permalink; use for deep Reddit research where the rare find matters more than the summary."
+category: "Work and knowledge"
+include_in_prompt: true

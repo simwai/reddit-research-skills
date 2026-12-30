@@ -1,0 +1,5 @@
+name: "reddit_outreach"
+title: "Reddit Outreach"
+description: "Answer qualifying Reddit threads with one individual, disclosed developer reply per thread, behind safe-default rules (subreddit self-promotion rules checked first, style check on the final text, human approval of every draft before posting, no direct messages ever); use for any Reddit commenting in the user's own name."
+category: "Work and knowledge"
+include_in_prompt: true
